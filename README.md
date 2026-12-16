@@ -6,15 +6,15 @@ Currently this is Mac OS X only (tested only on Yosemite), though the code is al
 
 Ships with the following ported shaders:
 
-![alt tag](https://raw.githubusercontent.com/portsmouth/OculusShaderToy/master/images/seascape.png)
-![alt tag](https://raw.githubusercontent.com/portsmouth/OculusShaderToy/master/images/lovetunnel.png)
-![alt tag](https://raw.githubusercontent.com/portsmouth/OculusShaderToy/master/images/metaballs.png)
-![alt tag](https://raw.githubusercontent.com/portsmouth/OculusShaderToy/master/images/mengerDistort.png)
-![alt tag](https://raw.githubusercontent.com/portsmouth/OculusShaderToy/master/images/mengersDream.png)
-![alt tag](https://raw.githubusercontent.com/portsmouth/OculusShaderToy/master/images/waterpipe.png)
-![alt tag](https://raw.githubusercontent.com/portsmouth/OculusShaderToy/master/images/mirrorRoom.png)
-![alt tag](https://raw.githubusercontent.com/portsmouth/OculusShaderToy/master/images/repetition.png)
-![alt tag](https://raw.githubusercontent.com/portsmouth/OculusShaderToy/master/images/minecraft.png)
+![alt tag](https://raw.githubusercontent.com/jamportz/OculusShaderToy/master/images/seascape.png)
+![alt tag](https://raw.githubusercontent.com/jamportz/OculusShaderToy/master/images/lovetunnel.png)
+![alt tag](https://raw.githubusercontent.com/jamportz/OculusShaderToy/master/images/metaballs.png)
+![alt tag](https://raw.githubusercontent.com/jamportz/OculusShaderToy/master/images/mengerDistort.png)
+![alt tag](https://raw.githubusercontent.com/jamportz/OculusShaderToy/master/images/mengersDream.png)
+![alt tag](https://raw.githubusercontent.com/jamportz/OculusShaderToy/master/images/waterpipe.png)
+![alt tag](https://raw.githubusercontent.com/jamportz/OculusShaderToy/master/images/mirrorRoom.png)
+![alt tag](https://raw.githubusercontent.com/jamportz/OculusShaderToy/master/images/repetition.png)
+![alt tag](https://raw.githubusercontent.com/jamportz/OculusShaderToy/master/images/minecraft.png)
 
 Some videos of it in action:
   - [Seascape](https://www.youtube.com/watch?v=0_Cj7mXfFUM)
@@ -52,5 +52,5 @@ Installation
 
 You need [Qt5](http://qt-project.org/downloads) installed, and Oculus [SDK](https://developer.oculus.com/downloads/) v0.4. Obviously an Oculus DK2 devkit would be handy as well.
 
-In the [OculusShaderToy.pro](https://github.com/portsmouth/OculusShaderToy/blob/master/OculusShaderToy.pro) file, set the variable OCULUS_SDK2 to the directory of your local installation of the Oculus SDK 2. This should then build in QtCreator (on Mac OS X Yosemite at least, but will probably work in previous versions).
+In the [OculusShaderToy.pro](https://github.com/jamportz/OculusShaderToy/blob/master/OculusShaderToy.pro) file, set the variable OCULUS_SDK2 to the directory of your local installation of the Oculus SDK 2. This should then build in QtCreator (on Mac OS X Yosemite at least, but will probably work in previous versions).
 
